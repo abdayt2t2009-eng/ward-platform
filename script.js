@@ -10,4 +10,18 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
+
+  const tasks = document.querySelectorAll(
+    'input[type="checkbox"]'
+  );
+
+  tasks.forEach(function (task, index) {
+    const key = "ward_task_" + index;
+
+    task.checked = localStorage.getItem(key) === "true";
+
+    task.addEventListener("change", function () {
+      localStorage.setItem(key, task.checked);
+    });
+  });
 });
