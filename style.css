@@ -1,0 +1,34 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  background: #f2f7f3;
+  color: #234333;
+}
+
+h1, h2, h3 {
+  color: #258653;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 24px;
+  background: #258653;
+  color: white;
+  font-size: 17px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  margin: 15px auto;
+  max-width: 450px;
+  box-shadow: 0 3px 12px #00000010;
+}
